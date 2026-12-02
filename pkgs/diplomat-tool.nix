@@ -9,10 +9,10 @@ rustPlatform.buildRustPackage rec {
 
   src = fetchCrate {
     inherit pname version;
-    hash = "";
+    hash = "sha256-Hmlal9nboCfhCTaspVx1NfnFvtGq80LoIxTopXqMiuo=";
   };
 
-  cargoHash = "";
+  cargoHash = "sha256-5ONXTumsnu8jT6YmOI3UMC3bJO8MzLq+C00vLyN7g7w=";
 
   meta = {
     description = "Tool for generating FFI bindings for various languages";

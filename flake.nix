@@ -84,6 +84,7 @@
 
           perSystem =
             {
+              config,
               system,
               ...
             }:
@@ -107,6 +108,10 @@
               # The local namespace also contains builders and helper functions;
               # only concrete derivations are valid flake package outputs.
               packages = lib.filterAttrs (_: lib.isDerivation) localPackages;
+              # `nix flake check` builds `checks` but only evaluates `packages`,
+              # so mirror every exported package into a check to keep the whole
+              # package output buildable.
+              checks = config.packages;
 
               gitHooks = {
                 pre-commit = pkgs.writeNushellScript "pre-commit" ''
