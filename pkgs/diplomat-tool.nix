@@ -5,14 +5,14 @@
 }:
 rustPlatform.buildRustPackage rec {
   pname = "diplomat-tool";
-  version = "0.16.1";
+  version = "0.17.0";
 
   src = fetchCrate {
     inherit pname version;
-    hash = "sha256-+x1uEhnVq/47lTycPtHqE4T0z2dLCpQUWXFdzyLoZQY=";
+    hash = "";
   };
 
-  cargoHash = "sha256-gdyerVP3mq99MyCe+h4WrCola/xhun/o9K+CCshrVPo=";
+  cargoHash = "";
 
   meta = {
     description = "Tool for generating FFI bindings for various languages";
