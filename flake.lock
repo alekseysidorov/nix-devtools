@@ -77,11 +77,11 @@
     "rust-advisory-db": {
       "flake": false,
       "locked": {
-        "lastModified": 1798000914,
-        "narHash": "sha256-duuYcaY7Bkh7f3fdzMH3r/7lyGLCgQjfUE5+L/nGoS8=",
+        "lastModified": 1798009777,
+        "narHash": "sha256-Qts5G0CcgEFXTFHjBk2dsDh3PkZEO55XI/IZHNioVQI=",
         "owner": "rustsec",
         "repo": "advisory-db",
-        "rev": "9e00ea569ee88c44f5560687a3992b30158dab0f",
+        "rev": "7024d8e17481e6b22551ae27acc0d65522bad85d",
         "type": "github"
       },
       "original": {
